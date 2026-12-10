@@ -99,13 +99,36 @@ Os documentos contêm os registros parciais disponíveis das interações com a 
 
 ## Equipe
 
-- Anna Cristina Nogueira dos Santos
-- Kassandra Nascimento Araújo
-- Pollyana da Costa Sousa Silva
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Tinasenac">
+        <img src="https://wsrv.nl/?url=github.com/Tinasenac.png&w=120&h=120&fit=cover&mask=circle&output=png" width="100" alt="Anna Cristina"/><br>
+        <b>Anna Cristina Nogueira dos Santos</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/kassandraroubadaphp">
+        <img src="https://wsrv.nl/?url=github.com/kassandraroubadaphp.png&w=120&h=120&fit=cover&mask=circle&output=png" width="100" alt="Kassandra"/><br>
+        <b>Kassandra Nascimento Araújo</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/LlyanaP">
+        <img src="https://wsrv.nl/?url=github.com/LlyanaP.png&w=120&h=120&fit=cover&mask=circle&output=png" width="100" alt="Pollyana"/><br>
+        <b>Pollyana da Costa Sousa Silva</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
 **Professor:** Guilherme
 
 **Disciplina:** Algoritmos II
+
+</div>
 
 ---
 
